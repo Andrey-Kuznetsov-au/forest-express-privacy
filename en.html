@@ -13,24 +13,34 @@ footer{margin:2.7rem 0 0;border-top:1px solid #a6b8a6;padding-top:1rem;font-size
 @media print{html{background:white;color:black}body{margin:0;padding:0;font-size:11pt}h2{break-after:avoid}}
 
 nav{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 1.2em}h2[id]{scroll-margin-top:20px}
-</style></head><body><nav><a href="./" lang="ru" hreflang="ru">Русский</a><a href="#support">Support</a></nav>
+</style></head><body>
+<nav><a href="./" lang="ru" hreflang="ru">Русский</a><a href="#analytics">Analytics</a><a href="#support">Support</a></nav>
 <header><p>Forest Express · Лесной экспресс</p><h1>Privacy policy</h1></header>
-<main><p>Updated 30 December 2026. No account is needed to play. The Android and iOS test versions use Google AdMob demo ads. The standalone browser version does not request ads.</p>
-<h2>On your device</h2>
-<p>The game saves your current level, stars, sound settings and language choice in local app or browser storage. We do not send them to our server. They remain until you clear the app’s storage on Android, delete the app on iOS or clear the site data in your browser.</p>
-<h2>Age and choice</h2>
-<p>On Android from build 2 and on iOS in version 1.0.4, you can enter your age in years or skip the question. The game checks your answer on the device and clears the field. It does not store or transmit your age. If you enter an age under 18 or skip the question, the game does not request ads or start Google’s consent service. You can still play every level.</p>
-<h2>Ads and consent</h2>
-<p>For adults, Google User Messaging Platform checks whether a consent form is needed. Where available, you can change your choices in the game menu under ad settings. The game requests ads only when the consent service allows it. Play continues if ads are unavailable.</p>
-<p>Ad personalization and advertising ID permissions are disabled on Android from build 2. On iOS in version 1.0.4 the game disables ad personalization, the publisher first-party ID and the ad SDK’s collection of coarse location through system location services. The game does not request tracking permission.</p>
-<h2>What Google may receive</h2>
-<p>When these services run, Google and advertising partners may process your IP address and approximate location inferred from it, available device and ad identifiers, system information, app launches and activity, ad interactions and crash reports. These may be used for consent, ad delivery and measurement, analytics, diagnostics and fraud prevention. The game does not request access to your GPS, camera, microphone or contacts.</p>
-<h2>Data in transit</h2>
-<p>Google’s <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android documentation</a> describes TLS encryption in transit. The Android app blocks unencrypted HTTP. See <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google’s iOS data disclosure</a> for information on the SDK for iPhone and iPad.</p>
-<h2>Retention and deletion</h2>
-<p>Clearing game progress does not delete data held by SDK providers. Read Google’s <a href="https://policies.google.com/privacy">privacy policy</a> and <a href="https://policies.google.com/technologies/retention">retention policy</a> for how long Google keeps data, your choices and ways to contact Google. Device privacy settings may offer advertising controls.</p>
-<h2 id="support">Support and ad complaints</h2>
-<p>Email the developer at <a href="mailto:andrey.kuznetsov.au@gmail.com">andrey.kuznetsov.au@gmail.com</a> to report a bug, ask a privacy question, report an inappropriate ad or request deletion of your correspondence.</p>
-<p>Include the game name, version and platform. For an ad complaint, include the approximate time and a short description. Do not send passwords, verification codes or device identifiers.</p>
-<p>If you are under 18, please ask an adult for help. We use your email address and message to respond and resolve the issue. We keep the correspondence while handling your request and longer if required by law.</p>
+<main>
+<p>Updated <time datetime="2026-12-30">30 December 2026</time>. You can play without an account. All levels are available whether or not you enter your age or turn on analytics.</p>
+<h2>Which version are you playing?</h2>
+<p>The <strong>browser version</strong> does not request ads or use Firebase Analytics.</p>
+<p>The <strong>Android and iOS test builds</strong>, including version 1.0.4 for closed testing, use Google AdMob demo ads. They do not include Firebase Analytics.</p>
+<p>In <strong>upcoming store releases</strong>, adults may see live AdMob ads. Adults will also be able to turn on gameplay analytics separately. Both features are described below.</p>
+<h2>Age and access to the game</h2>
+<p>On Android from build 2 and on iOS from version 1.0.4, you can enter your age in years at launch or skip the question. The game checks your answer on the device and immediately clears the field. We do not save or transmit your age.</p>
+<p>Before you answer, the game does not request ads, start Google's consent form or enable Firebase Analytics. If you skip the question or enter an age under 18, these features stay off for the entire session.</p>
+<h2>Data on your device</h2>
+<p>The game stores your current level, stars, language and sound settings on your device. You can remove them by clearing the app's storage on Android, deleting the app on iOS or clearing site data in your browser. If you turn on analytics, the level number also appears in gameplay reports.</p>
+<h2>Ads and your choices</h2>
+<p>If you enter an age of 18 or older, Google's User Messaging Platform checks whether a consent form is needed. Where available, you can change your choices in the game's ad settings. The game requests an ad only when the consent service allows it. You can keep playing if an ad fails to load.</p>
+<p>We disable ad personalization and request ads with a maximum content rating of G for general audiences. On Android, advertising ID permissions are disabled. On iOS, the game does not ask for tracking permission and disables the ad SDK's use of the publisher first-party ID and system location services.</p>
+<p>Even for demo ads, Google and its advertising partners may process your IP address, the approximate region inferred from it, available device identifiers, system details, app launches, ad views, taps and crash information. They may use this information to manage consent, deliver and measure ads, diagnose problems and prevent fraud. The game does not request access to GPS, the camera, the microphone or contacts.</p>
+<h2 id="analytics">Gameplay analytics</h2>
+<p>In versions that include Firebase Analytics, analytics is off at every new launch. If you are at least 18 and indicated this at launch, open <strong>Privacy</strong> in the game menu to turn on analytics for the current session. Your ad settings do not change this choice.</p>
+<p>Analytics helps us see which levels players find difficult. After you opt in, the game sends two events to Google Firebase Analytics. The level start event (<code>level_start</code>) includes the level number from 1 to 15 (<code>level_name</code>). The end of an attempt (<code>level_end</code>) includes the same number and whether you won or lost (<code>success</code>).</p>
+<p>Firebase may also process automatic events, an app instance identifier, device details, app version, region and session information. The game does not assign a user ID. Advertising features, personalization and collection of Android and iOS advertising IDs are disabled for analytics.</p>
+<p>To withdraw your consent, turn off analytics under <strong>Privacy</strong>. The game stops collection and resets local Firebase Analytics data. Your game progress is preserved. Resetting analytics does not erase data already sent to Google.</p>
+<h2>Data transfers and retention</h2>
+<p>The Android app blocks unencrypted HTTP connections. Google describes the data its services transmit and how it protects connections in its documentation for <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">AdMob on Android</a>, <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">AdMob on iOS</a> and <a href="https://firebase.google.com/support/privacy">Firebase</a>.</p>
+<p>Retention periods depend on the type of data and how it is used. For more on your choices and how long data is kept, see Google's <a href="https://policies.google.com/privacy">privacy policy</a> and <a href="https://policies.google.com/technologies/retention">retention policy</a>. Uninstalling the game does not erase data Google already received.</p>
+<h2 id="support">Your rights, support and ad complaints</h2>
+<p>Email the developer at <a href="mailto:andrey.kuznetsov.au@gmail.com">andrey.kuznetsov.au@gmail.com</a> to ask a question, request access to your data, ask for corrections or deletion, object to processing or request limits on it. Tell us what you would like to do. What we can do depends on applicable law and whether we can identify the relevant records.</p>
+<p>For a bug report, include the game name, platform and version. For an ad complaint, add the approximate time and a brief description of the ad. Please do not send your age, passwords, verification codes or device identifiers. If you are under 18, ask an adult to help.</p>
+<p>We use your email address and message to reply and resolve the issue. We keep this correspondence while handling the request and longer if required by law. You may ask us to delete it.</p>
 </main><footer>Forest Express · com.pinepass.express</footer></body></html>
